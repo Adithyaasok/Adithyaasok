@@ -36,21 +36,21 @@ I'm an MCA student at **Muthoot Institute of Technology and Science, Ernakulam**
   <tr>
     <td width="33%" valign="top">
       <strong><a href="https://github.com/Adithyaasok/BrainCare-AI">BrainCare AI</a></strong><br />
-      <sub>Clinical EEG Seizure Detection</sub>
-      <p>Clinical decision support web app analyzing EEG recordings with XGBoost to detect epileptic seizures, manage patient records, and generate diagnostic reports.</p>
-      <code>Python</code> · <code>Flask</code> · <code>XGBoost</code> · <code>MySQL</code>
+      <sub>EEG Seizure Detection System</sub>
+      <p>Developed an AI-powered clinical decision support system that analyzes EEG recordings to automatically detect epileptic seizures, manage patient records, and generate diagnostic reports for medical professionals. Built using Python (Flask), XGBoost, MySQL, HTML, CSS, JavaScript, and Bootstrap 5.</p>
+      <code>Python (Flask)</code> · <code>XGBoost</code> · <code>MySQL</code> · <code>Bootstrap 5</code>
     </td>
     <td width="33%" valign="top">
       <strong><a href="https://github.com/Adithyaasok/SnapshotSpy">SnapshotSpy</a></strong><br />
-      <sub>AI Home Security System</sub>
-      <p>Computer-vision security pipeline using face recognition to distinguish authorized people from unknown visitors and trigger real-time alerts.</p>
-      <code>Python</code> · <code>Face Recognition</code> · <code>MySQL</code>
+      <sub>AI-Based Home Security System</sub>
+      <p>Developed a Python-based AI home security system using face recognition to identify authorized and unknown visitors and send real-time alerts. Integrated MySQL, HTML, CSS, and JavaScript.</p>
+      <code>Python</code> · <code>Face Recognition</code> · <code>MySQL</code> · <code>HTML/CSS/JS</code>
     </td>
     <td width="33%" valign="top">
       <strong><a href="https://github.com/Adithyaasok/HostelSync">HostelSync</a></strong><br />
-      <sub>Java MVC Operations Suite</sub>
-      <p>Role-based desktop application for managing student records, room allocation, fee tracking, complaints, and leave workflows.</p>
-      <code>Java Swing</code> · <code>JDBC</code> · <code>MySQL</code> · <code>MVC</code>
+      <sub>Hostel Management System</sub>
+      <p>Developed a Java-based hostel management system to manage student records, room allocation, fees, complaints, and leave requests with role-based access. Built using Java Swing, MySQL, JDBC, and MVC architecture.</p>
+      <code>Java Swing</code> · <code>MySQL</code> · <code>JDBC</code> · <code>MVC</code>
     </td>
   </tr>
 </table>
