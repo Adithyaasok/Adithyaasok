@@ -4,12 +4,11 @@
 
 <br />
 
-I'm an MCA student at **Muthoot Institute of Technology and Science, Ernakulam** (`9.11 CGPA`) focused on turning machine learning models and backend logic into clean, usable software—from clinical EEG analysis and computer-vision security tools to structured Java MVC systems.
+I'm an MCA student at **Muthoot Institute of Technology and Science, Ernakulam** (`9.11 CGPA`) building full-stack web applications, backend services, and intelligent software systems.
 
 <p align="left">
   <a href="mailto:adithya4842@gmail.com"><strong>adithya4842@gmail.com</strong></a> &nbsp;·&nbsp;
-  <span>Kerala, India</span> &nbsp;·&nbsp;
-  <span>Open to SWE / ML Internships &amp; 2027 Roles</span>
+  <span>Kerala, India</span>
 </p>
 
 ---
