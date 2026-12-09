@@ -16,16 +16,16 @@ I'm an MCA student at **Muthoot Institute of Technology and Science, Ernakulam**
 ### Toolbox
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=38bdf8" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-1e293b?style=flat-square&logo=openjdk&logoColor=fb923c" alt="Java" />
-  <img src="https://img.shields.io/badge/C-1e293b?style=flat-square&logo=c&logoColor=94a3b8" alt="C" />
-  <img src="https://img.shields.io/badge/Flask-1e293b?style=flat-square&logo=flask&logoColor=34d399" alt="Flask" />
-  <img src="https://img.shields.io/badge/XGBoost-1e293b?style=flat-square&logo=python&logoColor=c084fc" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/MySQL-1e293b?style=flat-square&logo=mysql&logoColor=60a5fa" alt="MySQL" />
-  <img src="https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=fbbf24" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-1e293b?style=flat-square&logo=html5&logoColor=f97316" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1e293b?style=flat-square&logo=css3&logoColor=38bdf8" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Bootstrap_5-1e293b?style=flat-square&logo=bootstrap&logoColor=a855f7" alt="Bootstrap 5" />
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=38bdf8" alt="Python" /></a>
+  <a href="https://dev.java/"><img src="https://img.shields.io/badge/Java-1e293b?style=flat-square&logo=openjdk&logoColor=fb923c" alt="Java" /></a>
+  <a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/C-1e293b?style=flat-square&logo=c&logoColor=94a3b8" alt="C" /></a>
+  <a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/Flask-1e293b?style=flat-square&logo=flask&logoColor=34d399" alt="Flask" /></a>
+  <a href="https://xgboost.readthedocs.io/"><img src="https://img.shields.io/badge/XGBoost-1e293b?style=flat-square" alt="XGBoost" /></a>
+  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-1e293b?style=flat-square&logo=mysql&logoColor=60a5fa" alt="MySQL" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=fbbf24" alt="JavaScript" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-1e293b?style=flat-square&logo=html5&logoColor=f97316" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1e293b?style=flat-square&logo=css&logoColor=38bdf8" alt="CSS3" /></a>
+  <a href="https://getbootstrap.com/"><img src="https://img.shields.io/badge/Bootstrap_5-1e293b?style=flat-square&logo=bootstrap&logoColor=a855f7" alt="Bootstrap 5" /></a>
 </p>
 
 ---
